@@ -11,19 +11,19 @@
       "name": "YouTubePlus",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "mrdrvt99",
-      "subtitle": "YouTube 21.50.4 / YouTubePlus 6.0.2",
+      "subtitle": "YouTube 21.51.1 / YouTubePlus 6.0.3",
       "localizedDescription": "YouProEXTRAのYouTubePlus IPAです。",
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "#FF0000",
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-17T02:05:44Z",
-          "localizedDescription": "YouTubePlus_21.50.4_6.0.2",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-          "size": 157818098
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21T19:12:09Z",
+          "localizedDescription": "YouTubePlus_21.51.1_6.0.3",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+          "size": 158453359
         }
       ]
     }
