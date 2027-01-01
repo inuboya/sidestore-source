@@ -1,8 +1,8 @@
 {
   "name": "YouProEXTRA",
   "identifier": "com.inuboya.youproextra-source-v2",
-  "subtitle": "YouTubePlus IPA (mrdrvt99/YouProEXTRA)",
-  "description": "GitHub ReleasesのYouTubePlus IPAをSideStoreで入れるためのソースです。",
+  "subtitle": "YouTubePlus IPA / Norikae",
+  "description": "SideStoreで入れるためのソースです。YouTubePlus（mrdrvt99/YouProEXTRA）と自作乗換案内アプリNorikaeが入っています。",
   "iconURL": "https://github.com/mrdrvt99.png",
   "website": "https://github.com/mrdrvt99/YouProEXTRA/releases",
   "tintColor": "#FF0000",
@@ -24,6 +24,26 @@
           "localizedDescription": "YouTubePlus_21.51.1_6.0.3",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
           "size": 158453359
+        }
+      ]
+    },
+    {
+      "name": "Norikae",
+      "bundleIdentifier": "local.norikae.app",
+      "developerName": "inuboya",
+      "subtitle": "乗換案内・運行情報",
+      "localizedDescription": "自作の乗換案内アプリです。リアルタイム表示（路線登録）、経路検索、時刻表、運行情報、遅延回避検索が使えます。",
+      "iconURL": "https://raw.githubusercontent.com/inuboya/sidestore-source/main/norikae-icon.png",
+      "tintColor": "#1B6AC9",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "3.5.2",
+          "buildVersion": "50",
+          "date": "2027-01-02T02:45:00+09:00",
+          "localizedDescription": "路線登録方式のリアルタイム表示、深夜始発の路線一致修正",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.5.2/Norikae.ipa",
+          "size": 181498
         }
       ]
     }
