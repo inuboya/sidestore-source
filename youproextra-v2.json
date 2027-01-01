@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.5.4",
+          "buildVersion": "52",
+          "date": "2027-01-02T02:57:00+09:00",
+          "localizedDescription": "遅延表示の見込み時刻・列車位置表示、回避ボタンは異常時のみ表示",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.5.4/Norikae.ipa",
+          "size": 187856
+        },
+        {
           "version": "3.5.2",
           "buildVersion": "50",
           "date": "2027-01-02T02:45:00+09:00",
