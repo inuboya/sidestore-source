@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.7.2",
+          "buildVersion": "63",
+          "date": "2027-01-02T17:10:00+09:00",
+          "localizedDescription": "運行情報の路線図をJR風デフォルメに。縦・横・45度斜め＋丸い角、山手線は角丸八角形、駅名は黒ピル（v3.7.2）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.7.2/Norikae.ipa",
+          "size": 209706
+        },
+        {
           "version": "3.7.1",
           "buildVersion": "62",
           "date": "2027-01-02T17:05:00+09:00",
