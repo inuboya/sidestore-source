@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.5.5",
+          "buildVersion": "53",
+          "date": "2027-01-02",
+          "localizedDescription": "遅延の見込み時刻・列車位置・混雑表示と途中駅レイアウトを改善（v3.5.5）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.5.5/Norikae.ipa",
+          "size": 195775
+        },
+        {
           "version": "3.5.4",
           "buildVersion": "52",
           "date": "2027-01-02T02:57:00+09:00",
