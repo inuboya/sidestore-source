@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.7.1",
+          "buildVersion": "62",
+          "date": "2027-01-02T17:05:00+09:00",
+          "localizedDescription": "運行情報の路線図を横長デフォルメに。山手線は大きな円で、カード幅いっぱいに表示（v3.7.1）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.7.1/Norikae.ipa",
+          "size": 209538
+        },
+        {
           "version": "3.7.0",
           "buildVersion": "61",
           "date": "2027-01-02T16:56:00+09:00",
