@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.5.9",
+          "buildVersion": "57",
+          "date": "2027-01-02T16:36:00+09:00",
+          "localizedDescription": "遅延・位置の診断表示を追加し、列車位置API取得経路を修正（v3.5.9）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.5.9/Norikae.ipa",
+          "size": 201652
+        },
+        {
           "version": "3.5.8",
           "buildVersion": "56",
           "date": "2027-01-02T16:32:18+09:00",
