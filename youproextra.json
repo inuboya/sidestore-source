@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.7.0",
+          "buildVersion": "61",
+          "date": "2027-01-02T16:56:00+09:00",
+          "localizedDescription": "運行情報タブに路線図を追加。遅延路線がオレンジに光り、タップで拡大表示（v3.7.0）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.7.0/Norikae.ipa",
+          "size": 209512
+        },
+        {
           "version": "3.6.2",
           "buildVersion": "60",
           "date": "2027-01-02T16:49:00+09:00",
