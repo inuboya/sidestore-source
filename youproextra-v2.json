@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.6.2",
+          "buildVersion": "60",
+          "date": "2027-01-02T16:49:00+09:00",
+          "localizedDescription": "折りたたみボタンは上段カードだけに（v3.6.2）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.6.2/Norikae.ipa",
+          "size": 201909
+        },
+        {
           "version": "3.6.1",
           "buildVersion": "59",
           "date": "2027-01-02T16:44:00+09:00",
