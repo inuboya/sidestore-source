@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.6.1",
+          "buildVersion": "59",
+          "date": "2027-01-02T16:44:00+09:00",
+          "localizedDescription": "カードタップの途中駅も縦ライン＋位置表示に統一、時刻表に路線色バーと遅延表示（v3.6.1）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.6.1/Norikae.ipa",
+          "size": 201409
+        },
+        {
           "version": "3.6.0",
           "buildVersion": "58",
           "date": "2027-01-02T16:41:00+09:00",
