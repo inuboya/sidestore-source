@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.9.6",
+          "buildVersion": "75",
+          "date": "2027-01-03T04:05:00+09:00",
+          "localizedDescription": "Norikae v3.9.6",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.9.6/Norikae.ipa",
+          "size": 264697
+        },
+        {
           "version": "3.9.5",
           "buildVersion": "74",
           "date": "2027-01-03T03:58:00+09:00",
