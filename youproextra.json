@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.6.0",
+          "buildVersion": "58",
+          "date": "2027-01-02T16:41:00+09:00",
+          "localizedDescription": "遅延・列車位置の照合不具合を修正し診断表示を削除（v3.6.0）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.6.0/Norikae.ipa",
+          "size": 200377
+        },
+        {
           "version": "3.5.9",
           "buildVersion": "57",
           "date": "2027-01-02T16:36:00+09:00",
