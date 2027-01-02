@@ -38,6 +38,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "3.8.0",
+          "buildVersion": "64",
+          "date": "2027-01-02T17:38:00+09:00",
+          "localizedDescription": "運行情報タブに列車走行位置を追加。上野東京・湘南新宿・東海道・横須賀・京浜東北・山手線の列車を駅間に表示、遅延・混雑付き、30秒更新（v3.8.0）",
+          "downloadURL": "https://github.com/inuboya/sidestore-source/releases/download/norikae-v3.8.0/Norikae.ipa",
+          "size": 220735
+        },
+        {
           "version": "3.7.2",
           "buildVersion": "63",
           "date": "2027-01-02T17:10:00+09:00",
